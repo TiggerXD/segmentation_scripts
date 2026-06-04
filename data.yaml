@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['BlackSpot', 'FreshLeaves', 'Mildew', 'RedMite', 'Thrips']
+
+roboflow:
+  workspace: tigers-domain
+  project: tigers-domain
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/tigers-domain/tigers-domain/dataset
